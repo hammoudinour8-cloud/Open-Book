@@ -1,0 +1,77 @@
+div>img{
+    width: 3%;
+    height: 20px;
+    display: inline;
+    border-radius: 25px;
+}
+label{
+    color: aliceblue;
+}
+span{
+    color: purple;
+}
+h2{
+    color: white;
+}
+h1{
+    color: purple;
+}
+h4{
+    color: darkgrey;
+}
+#livre1{
+    border: 1px white solid;
+    border-radius: 25px;
+    background-color: white;
+    color: purple;
+    margin-right: 10px;
+}
+#categorie1{
+    border: 1px white solid;
+    border-radius: 25px;
+    background-color: white;
+    color: purple; 
+    margin-right: 10px; 
+}
+#apropos1{
+    border: 1px white solid;
+    border-radius: 25px;
+    background-color: white;
+    color: purple;
+    margin-right: 10px;
+}
+
+#contact1{
+    border: 1px white solid;
+    border-radius: 25px;
+    background-color: white;
+    color: purple;
+    margin-right: 10px;
+}
+#connection1{
+    border: 1px white solid;
+    border-radius: 25px;
+    background-color: white;
+    color: purple;
+}
+#acceuil1{
+    border: 1px white solid;
+    border-radius: 25px;
+    background-color: white;
+    color: purple;
+    margin-right: 10px;
+}
+a{
+    text-decoration: none;
+    color: purple;
+}
+div{
+    
+    display: inline;
+}
+body{
+    background-image: url("../images/deslivree.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
