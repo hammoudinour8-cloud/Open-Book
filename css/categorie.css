@@ -54,3 +54,11 @@ body{
     float: left;
 
 }
+s{
+    border-radius: 2px;
+    font-size: x-large;
+    background-color: rgb(253, 251, 249);
+    color: rgb(85, 22, 144);
+    
+
+}
