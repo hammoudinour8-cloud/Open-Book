@@ -1,0 +1,10 @@
+#book img{
+    height: 500px;
+    width: 25%;
+    object-fit: cover;
+    background-color: white;
+    border-radius: 12px;
+    color: black;
+    overflow: hidden;
+}
+
