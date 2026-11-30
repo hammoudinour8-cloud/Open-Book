@@ -54,11 +54,45 @@ body{
     float: left;
 
 }
-s{
-    border-radius: 2px;
+.s{
+    border: 5px white solid;
+    border-radius: 25px;
     font-size: x-large;
-    background-color: rgb(253, 251, 249);
-    color: rgb(85, 22, 144);
-    
+    background-color: rgb(84, 44, 3);
+    color: rgb(181, 172, 155);
+    padding: 10px;
+}
+#jeunesse{
+    background-image: url("../images/jeunesse.png");
+    border-radius: 25px;
+    width: 49%;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
 
 }
+#Developpement{
+    background-image: url("../images/devpersonel.png");
+    border-radius: 25px;
+    width: 49%;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+
+}
+#Litterature{
+    background-image: url("../images/letre.png");
+    border-radius: 25px;
+    width: 49%;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+
+}
+
