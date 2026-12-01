@@ -4,6 +4,22 @@ div>img{
     display: inline;
     border-radius: 25px;
 }
+*{
+    box-sizing: border-box;
+}
+/* a l'aide de chat gpt */
+@media (max-width: 768px){
+    #bar{
+        flex-direction: column;
+        gap: 10px;
+    }
+    main{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+}
+/*************/
 label{
     color: aliceblue;
 }
